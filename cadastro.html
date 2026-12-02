@@ -22,7 +22,7 @@
             </a>
 
             <div id="navbar_desktop" class="d-none d-lg-block">
-                <ul id="navbar_desktop" class="list-unstyled m-0 d-flex gap-5 align-items-center">
+                <ul class="list-unstyled m-0 d-flex gap-5 align-items-center">
                     <li><a href="index.html" class="text-secondary text-decoration-none">HOME</a></li>
                     <li><a href="cardapio.html" class="text-secondary text-decoration-none">CARDÁPIO</a>
                     </li>
@@ -129,21 +129,21 @@
                     Registre-se e comece a comprar.</p>
             </div>
 
-            <form class="row g-3">
+            <form class="row g-3" method="post" action="">
                 <!-- {{-- p-0 para remover o pequeno espaçamento que estava tendo e desalinhando com os botões --}} -->
                 <div class="col-12">
                     <label for="inputEmail4" class="form-label">Email</label>
-                    <input type="email" class="form-control" id="inputEmail4" required>
+                    <input type="email" class="form-control" id="inputEmail4" name="userEmail" required>
                 </div>
 
                 <div class="col-12">
                     <label for="inputPassword4" class="form-label">Senha</label>
-                    <input type="password" class="form-control" id="inputPassword4" required>
+                    <input type="password" class="form-control" id="inputPassword4" name="userPassword" required>
                 </div>
 
                 <div class="col-12">
                     <label for="inputConfirmPassword4" class="form-label">Confirmar a senha</label>
-                    <input type="password" class="form-control" id="inputConfirmPassword4" required>
+                    <input type="password" class="form-control" id="inputConfirmPassword4" name="userPasswordConfirmation" required>
                 </div>
 
                 <div class="col-12 mt-4">
@@ -178,7 +178,6 @@
             </div>
 
             <p class="mt-4 text-center">Já possui uma conta? <a href="login.html">Entre</a></p>
-
         </div>
 
         <div class="img-login d-none d-lg-block">
